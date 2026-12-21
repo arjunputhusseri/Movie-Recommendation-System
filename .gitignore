@@ -1,0 +1,14 @@
+.venv/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+.env
+.streamlit/secrets.toml
+
+Procfile
+setup.sh
+
+tmdb_5000_credits.csv
+tmdb_5000_movies.csv
